@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automobilismo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Automobilismo: A Emoção nas Pistas</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#categorias">Categorias</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>O que é Automobilismo?</h2>
+    <p>O automobilismo é um esporte que envolve corridas de carros em diferentes modalidades, como Fórmula 1, Rally, NASCAR e muito mais. É um dos esportes mais populares do mundo, trazendo emoção e adrenalina para os fãs de velocidade.</p>
+  </section>
+
+  <section id="categorias">
+    <h2>Principais Categorias de Automobilismo</h2>
+    <ul>
+      <li>
+        <h3>Fórmula 1</h3>
+        <p>A Fórmula 1 é a principal categoria de automobilismo mundial, com carros de alta tecnologia e circuitos desafiadores.</p>
+      </li>
+      <li>
+        <h3>NASCAR</h3>
+        <p>Conhecida por suas corridas em ovais, a NASCAR é famosa nos Estados Unidos e possui carros robustos e velozes.</p>
+      </li>
+      <li>
+        <h3>Rally</h3>
+        <p>O Rally é uma modalidade que envolve corridas em terrenos irregulares, com carros preparados para enfrentar diversos tipos de superfícies.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria de Imagens</h2>
+    <div class="gallery">
+      <img src="images (1).jfif"Fórmula 1">
+      <img src="download.jfif" alt="NASCAR">
+      <img src="download (1).jfif" alt="Rally">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Automobilismo | Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+/* Resetando margens e padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo básico do corpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Estilos do cabeçalho */
+header {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Seções */
+section {
+  padding: 20px;
+  margin: 20px 0;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Galeria de imagens */
+.gallery {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+// Adicionando interatividade (por exemplo, alterar título ao clicar em um item de navegação)
+document.querySelectorAll('nav ul li a').forEach(item => {
+  item.addEventListener('click', (e) => {
+    alert('Você clicou em ' + e.target.textContent);
+  });
+});
